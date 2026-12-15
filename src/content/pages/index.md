@@ -5,7 +5,7 @@ sections:
   - type: intro
     layout: statement
     eyebrow: ECC 的个人博客
-    heading: "*豉汁排骨*，一直游到排骨变白。"
+    heading: "一直游到*排骨变白*。"
     text: 欢迎来到 ECC 的个人博客。这里记录日常思考、折腾笔记与生活片段，慢慢更新，欢迎常来看看。
     cta:
       label: 阅读文章
