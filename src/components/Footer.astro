@@ -1,0 +1,25 @@
+---
+import { SITE_AUTHOR, SITE_TITLE } from '../consts';
+const today = new Date();
+---
+
+<footer>
+	&copy; {today.getFullYear()} {SITE_AUTHOR} · {SITE_TITLE}
+</footer>
+<style>
+	footer {
+		grid-column: 2;
+		grid-row: 2;
+		padding: 2em 1em 3em 1em;
+		border-top: 1px solid rgb(var(--gray-light));
+		color: rgb(var(--gray));
+		font-size: 0.9rem;
+		text-align: center;
+	}
+	@media (max-width: 768px) {
+		footer {
+			grid-column: 1;
+			grid-row: 3;
+		}
+	}
+</style>

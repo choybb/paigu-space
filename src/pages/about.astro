@@ -1,0 +1,19 @@
+---
+import AboutHeroImage from '../assets/blog-placeholder-about.jpg';
+import Layout from '../layouts/BlogPost.astro';
+import { SITE_AUTHOR, SITE_DESCRIPTION, SITE_TITLE } from '../consts';
+---
+
+<Layout
+	title="关于我"
+	description={`关于 ${SITE_AUTHOR} 和「${SITE_TITLE}」`}
+	pubDate={new Date('2026-12-14')}
+	heroImage={AboutHeroImage}
+>
+	<p>
+		你好，我是 <strong>{SITE_AUTHOR}</strong>，欢迎来到我的个人博客「<strong>{SITE_TITLE}</strong>」——{SITE_DESCRIPTION}。
+	</p>
+	<p>
+		这个角落由 Astro 驱动，部署在 Cloudflare Workers 上。关于页的详细内容还在构思中，之后会慢慢补充。
+	</p>
+</Layout>
