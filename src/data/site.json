@@ -1,0 +1,162 @@
+{
+  "name": "豉汁排骨",
+  "tagline": "一直游到排骨变白",
+  "description": "欢迎来到 ECC 的个人博客「豉汁排骨」。这里记录日常思考、折腾笔记与生活片段。",
+  "url": "https://paigu-space.fywoogpt.workers.dev",
+  "lang": "zh-CN",
+  "locale": "zh-CN",
+  "email": "",
+  "titleTemplate": "{title} · {site}",
+  "shareImage": "/images/share.jpg",
+  "shareImageAlt": "豉汁排骨 — 一直游到排骨变白",
+  "social": [
+    {
+      "label": "GitHub",
+      "href": "https://github.com/choybb"
+    }
+  ],
+  "footerText": "由 Astro 与 Galley 主题构建，部署在 Cloudflare Workers。",
+  "blog": {
+    "pageSize": 10,
+    "feedItems": 20,
+    "relatedPosts": 3
+  },
+  "labels": {
+    "skipLink": "跳到正文",
+    "home": "豉汁排骨首页",
+    "nav": {
+      "main": "主导航",
+      "footer": "页脚导航",
+      "menu": "菜单",
+      "close": "关闭",
+      "search": "搜索",
+      "feed": "RSS 订阅",
+      "social": "其他地方",
+      "privacyChoices": "隐私设置"
+    },
+    "theme": {
+      "label": "外观模式",
+      "toLight": "切换到浅色模式",
+      "toDark": "切换到深色模式"
+    },
+    "post": {
+      "by": "作者",
+      "and": "与",
+      "published": "发布于",
+      "updated": "更新于",
+      "readingTime": "约 {minutes} 分钟阅读",
+      "inShort": "要点速览",
+      "contents": "目录",
+      "onThisPage": "本文目录",
+      "backToTop": "回到顶部",
+      "tags": "标签",
+      "series": "所属系列（第 {part} / {total} 篇）：",
+      "seriesNav": "系列目录",
+      "seriesPart": "第 {part} 篇",
+      "youAreHere": "当前正在阅读",
+      "sources": "参考资料",
+      "howMade": "写作说明",
+      "ai": {
+        "none": "本文未使用 AI，全部文字与内容均由作者独立撰写。",
+        "research": "AI 辅助查找与核对资料，正文由作者撰写。",
+        "editing": "正文由作者撰写，AI 协助润色与校对。",
+        "drafting": "基于作者笔记由 AI 生成初稿，经作者重写与核查。"
+      },
+      "revisions": "修订记录",
+      "originallyPublished": "最初发布于 {site}。",
+      "aboutAuthor": "关于作者",
+      "moreBy": "更多 {name} 的文章",
+      "related": "继续阅读",
+      "newer": "下一篇",
+      "older": "上一篇",
+      "copyMarkdown": "复制 Markdown",
+      "copied": "已复制",
+      "markdownVersion": "Markdown 版本",
+      "copyLink": "复制链接",
+      "linkCopied": "已复制链接",
+      "share": "分享",
+      "copyCode": "复制",
+      "codeCopied": "已复制"
+    },
+    "blog": {
+      "title": "文章",
+      "description": "「豉汁排骨」的全部文章，按发布时间倒序排列。",
+      "allPosts": "全部文章",
+      "pageOf": "第 {current} / {total} 页",
+      "pagination": "文章分页",
+      "newerPage": "上一页",
+      "olderPage": "下一页",
+      "empty": "这里暂时还没有文章，第一篇正在路上。",
+      "readMore": "阅读全文",
+      "posts": "{count} 篇文章",
+      "post": "1 篇文章"
+    },
+    "tags": {
+      "title": "标签",
+      "description": "「豉汁排骨」目前涵盖的所有主题与标签。",
+      "tagTitle": "{tag}",
+      "tagDescription": "「豉汁排骨」中标签为「{tag}」的全部文章。",
+      "allTopics": "全部标签"
+    },
+    "series": {
+      "title": "系列",
+      "description": "适合按顺序连贯阅读的专题文章。",
+      "parts": "共 {count} 篇",
+      "ongoing": "连载中",
+      "complete": "已完结",
+      "start": "从第 1 篇开始",
+      "allSeries": "全部系列"
+    },
+    "authors": {
+      "postsBy": "{name} 的文章",
+      "links": "相关链接"
+    },
+    "archive": {
+      "title": "归档",
+      "description": "「豉汁排骨」按年份整理的完整文章目录。",
+      "count": "自 {year} 年起，共 {count} 篇文章"
+    },
+    "search": {
+      "title": "搜索",
+      "description": "搜索「豉汁排骨」的全部文章。",
+      "label": "搜索文章",
+      "placeholder": "输入关键词，如：建站、Astro、随笔…",
+      "button": "搜索",
+      "results": "找到 {count} 篇与「{query}」相关的文章",
+      "oneResult": "找到 1 篇与「{query}」相关的文章",
+      "none": "没有找到与「{query}」相关的内容。试试更短的关键词，或浏览标签页。",
+      "hint": "支持按标题、简介、标签与小标题检索。",
+      "noScript": "站内搜索需要启用 JavaScript，你也可以直接查看归档页。"
+    },
+    "embeds": {
+      "showData": "查看数据表",
+      "source": "数据来源",
+      "yes": "是",
+      "no": "否",
+      "partly": "部分",
+      "pros": "优点",
+      "cons": "不足",
+      "bestFor": "适合人群",
+      "score": "{score} / {outOf}",
+      "play": "观看视频",
+      "opensElsewhere": "将在外部网站打开",
+      "chartLabel": "图表：{title}",
+      "invalid": "此嵌入块暂时无法显示"
+    },
+    "callouts": {
+      "note": "说明",
+      "tip": "提示",
+      "important": "重点",
+      "warning": "注意",
+      "caution": "警告"
+    },
+    "notFound": {
+      "home": "返回首页"
+    },
+    "dev": {
+      "unknownSection": "该区块类型暂无对应组件",
+      "chooseForm": "请为此区块选择表单。",
+      "unknownForm": "找不到名为「{id}」的表单。"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "豉汁排骨邮件订阅",
+  "submitLabel": "订阅",
+  "fields": [
+    {
+      "id": "email",
+      "type": "email",
+      "label": "电子邮箱",
+      "required": true
+    },
+    {
+      "id": "source",
+      "type": "hidden",
+      "autofill": { "from": "page-url" }
+    }
+  ],
+  "destinations": [
+    { "provider": "galley", "settings": {} }
+  ],
+  "afterSubmit": [
+    {
+      "type": "message",
+      "title": "订阅成功",
+      "text": "有新文章发布时将发送到 **{{email}}**。"
+    }
+  ],
+  "errorMessage": "订阅失败，请稍后重试。",
+  "spam": { "honeypot": true, "minSeconds": 2 },
+  "appearance": { "layout": "inline", "size": "regular", "labels": "above" }
+}

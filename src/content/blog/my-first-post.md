@@ -1,9 +1,12 @@
 ---
 title: '你好，世界：欢迎来到豉汁排骨'
 description: '「豉汁排骨」正式开张，记录用 Astro 和 Cloudflare Workers 从零搭建个人博客的第一步。'
-pubDate: '2026-12-14'
-heroImage: '../../assets/blog-placeholder-1.jpg'
+date: 2026-12-14
+author: ecc
 tags: ['随笔', '建站']
+image: '/images/blog/my-first-post.webp'
+imageAlt: '「豉汁排骨」第一篇文章的封面配图'
+featured: true
 ---
 
 欢迎来到 **豉汁排骨**！我是 **ECC**。

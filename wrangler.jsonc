@@ -1,14 +1,17 @@
+// Cloudflare Workers Static Assets 配置（对应线上 Worker: paigu-space）
 {
-	"$schema": "./node_modules/wrangler/config-schema.json",
-	"name": "paigu-space",
-	"compatibility_date": "2026-12-14",
-	"assets": {
-		"directory": "./dist"
-	},
-	"observability": {
-		"enabled": true,
-		"traces": {
-			"enabled": true
-		}
-	}
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "paigu-space",
+  "compatibility_date": "2026-12-15",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  },
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  }
 }

@@ -1,0 +1,29 @@
+{
+  "consent": {
+    "mode": "banner",
+    "defaults": [],
+    "googleConsentMode": true,
+    "banner": {
+      "title": "访问统计",
+      "text": "是否允许统计你的访问记录，以帮助了解哪些文章更受欢迎？在你同意前不会记录任何数据。",
+      "acceptLabel": "允许统计",
+      "rejectLabel": "暂不允许",
+      "settingsLabel": "自定义…",
+      "saveLabel": "保存设置",
+      "policyUrl": "/privacy/",
+      "policyLabel": "隐私说明"
+    }
+  },
+  "scripts": [
+    {
+      "id": "plausible",
+      "kind": "plausible",
+      "enabled": false,
+      "settings": {
+        "domain": "paigu-space.fywoogpt.workers.dev"
+      },
+      "note": "示例统计配置，默认关闭；如需开启可在设置中启用。",
+      "consent": "analytics"
+    }
+  ]
+}

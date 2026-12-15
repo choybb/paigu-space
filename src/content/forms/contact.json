@@ -1,0 +1,38 @@
+{
+  "name": "联系豉汁排骨",
+  "submitLabel": "发送",
+  "fields": [
+    {
+      "id": "name",
+      "type": "text",
+      "label": "你的称呼",
+      "required": true
+    },
+    {
+      "id": "email",
+      "type": "email",
+      "label": "电子邮箱",
+      "required": true
+    },
+    {
+      "id": "message",
+      "type": "textarea",
+      "label": "留言内容",
+      "required": true,
+      "help": "欢迎反馈勘误或交流想法。"
+    }
+  ],
+  "destinations": [
+    { "provider": "galley", "settings": {} }
+  ],
+  "afterSubmit": [
+    {
+      "type": "message",
+      "title": "已收到留言",
+      "text": "感谢来信，看到后会尽快回复。"
+    }
+  ],
+  "errorMessage": "发送失败，你的内容还保留在输入框中，请稍后再试。",
+  "spam": { "honeypot": true, "minSeconds": 3 },
+  "appearance": { "layout": "stacked", "size": "regular", "labels": "above" }
+}
